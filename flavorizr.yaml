@@ -1,0 +1,27 @@
+flavors:
+  dev:
+    app:
+      name: "[dev] Bamee"
+
+    android:
+      applicationId: "com.ductv.bamee.dev"
+    ios:
+      bundleId: "com.ductv.bamee.dev"
+
+  stg:
+    app:
+      name: "[stg] Bamee"
+
+    android:
+      applicationId: "com.ductv.bamee.stg"
+    ios:
+      bundleId: "com.ductv.bamee.stg"
+
+  prod:
+    app:
+      name: "Bamee"
+
+    android:
+      applicationId: "com.ductv.bamee"
+    ios:
+      bundleId: "com.ductv.bamee"
