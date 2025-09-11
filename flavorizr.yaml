@@ -4,11 +4,11 @@ flavors:
       name: "[dev] Bamee"
 
     android:
-      applicationId: "com.ductv.bamee.dev"
+      applicationId: "com.bamee.dev"
       firebase:
         config: "bamee_env/dev/google-services.json"
     ios:
-      bundleId: "com.ductv.bamee.dev"
+      bundleId: "com.bamee.dev"
       firebase:
         config: "bamee_env/dev/GoogleService-Info.plist"
 
@@ -17,11 +17,11 @@ flavors:
       name: "[stg] Bamee"
 
     android:
-      applicationId: "com.ductv.bamee.stg"
+      applicationId: "com.bamee.stg"
       firebase:
         config: "bamee_env/stg/google-services.json"
     ios:
-      bundleId: "com.ductv.bamee.stg"
+      bundleId: "com.bamee.stg"
       firebase:
         config: "bamee_env/stg/GoogleService-Info.plist"
 
@@ -30,11 +30,11 @@ flavors:
       name: "Bamee"
 
     android:
-      applicationId: "com.ductv.bamee"
+      applicationId: "com.bamee"
       firebase:
         config: "bamee_env/prod/google-services.json"
     ios:
-      bundleId: "com.ductv.bamee"
+      bundleId: "com.bamee"
       firebase:
         config: "bamee_env/prod/GoogleService-Info.plist"
 

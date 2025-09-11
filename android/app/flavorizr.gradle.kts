@@ -8,17 +8,17 @@ android.apply {
     productFlavors {
         create("dev") {
             dimension = "flavor-type"
-            applicationId = "com.ductv.bamee.dev"
+            applicationId = "com.bamee.dev"
             resValue(type = "string", name = "app_name", value = "[dev] Bamee")
         }
         create("stg") {
             dimension = "flavor-type"
-            applicationId = "com.ductv.bamee.stg"
+            applicationId = "com.bamee.stg"
             resValue(type = "string", name = "app_name", value = "[stg] Bamee")
         }
         create("prod") {
             dimension = "flavor-type"
-            applicationId = "com.ductv.bamee"
+            applicationId = "com.bamee"
             resValue(type = "string", name = "app_name", value = "Bamee")
         }
     }
