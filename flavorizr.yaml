@@ -5,8 +5,12 @@ flavors:
 
     android:
       applicationId: "com.ductv.bamee.dev"
+      firebase:
+        config: "bamee_env/dev/google-services.json"
     ios:
       bundleId: "com.ductv.bamee.dev"
+      firebase:
+        config: "bamee_env/dev/GoogleService-Info.plist"
 
   stg:
     app:
@@ -14,8 +18,12 @@ flavors:
 
     android:
       applicationId: "com.ductv.bamee.stg"
+      firebase:
+        config: "bamee_env/stg/google-services.json"
     ios:
       bundleId: "com.ductv.bamee.stg"
+      firebase:
+        config: "bamee_env/stg/GoogleService-Info.plist"
 
   prod:
     app:
@@ -23,5 +31,9 @@ flavors:
 
     android:
       applicationId: "com.ductv.bamee"
+      firebase:
+        config: "bamee_env/prod/google-services.json"
     ios:
       bundleId: "com.ductv.bamee"
+      firebase:
+        config: "bamee_env/prod/GoogleService-Info.plist"
