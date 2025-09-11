@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "142475730875",
+    "project_id": "bamee-stg",
+    "storage_bucket": "bamee-stg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:142475730875:android:a26d818b040e24e15aae9e",
+        "android_client_info": {
+          "package_name": "com.example.bamee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADt0ujK6Z1ATfGxMv3QTohi3mv3c4I5VI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

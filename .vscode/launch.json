@@ -1,0 +1,38 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Development",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--flavor",
+                "dev",
+                "-t",
+                "lib/main.dart"
+            ]
+        },
+        {
+            "name": "Stagging",
+            "request": "launch",
+            "type": "dart",
+            "args": [
+                "--flavor",
+                "stg",
+                "-t",
+                "lib/main.dart"
+            ]
+        },
+        {
+            "name": "Production",
+            "type": "dart",
+            "request": "launch",
+            "args": [
+                "--flavor",
+                "prod",
+                "-t",
+                "lib/main.dart"
+            ]
+        },
+    ]
+}
